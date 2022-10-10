@@ -18,7 +18,6 @@ export const useLocations = (numberOfResults:number):[Array<location>, Function]
         const locationList = data.results.map((result:any) => {
           return getFlattenedLocation(result.location);
         });
-        // TODO: Convert latitude and longitude to floats so they sort properly
         const sortedLocationList = sortObjectArrayByKey(locationList, 'city');
         setLocationList(sortedLocationList);
       })
