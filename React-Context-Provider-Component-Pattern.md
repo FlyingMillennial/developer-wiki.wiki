@@ -75,3 +75,5 @@ const ContextSetter = () => {
 
 export default ContextSetter;
 ```
+
+Tags: React Context, Design Pattern, React State, Controlled Component, JSX Typescript, Child Typescript, Props Interface
