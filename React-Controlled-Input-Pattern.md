@@ -3,7 +3,7 @@ When you want the value of an input bound to a state value in React, you need to
 ```typescript
 import React, { useState } from 'react';
 
-const InputCompoenent = () => {
+const InputComponent = () => {
 
     let [inputValue, setInputValue] = useState('');
 
