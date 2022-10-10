@@ -2,7 +2,7 @@ These are some thoughts I've come up with and written down about software engine
 
 ***
 
-"Perfection is the limit of quality as cost goes to infinity."  
+"Perfection is the limit of quality as cost approaches infinity."  
 \- Point of diminishing returns, good enough, value
 
 ***
@@ -79,6 +79,46 @@ These are some thoughts I've come up with and written down about software engine
 
 "Avoid contempt. Contempt is sticky.  Once you've engaged the disgust and revulsion portion of your brain you are biologically compelled to not change your mind, and changing your mind when given new information is critical to making the best possible decisions."  
 \- Contempt, consulting
+
+***
+
+"Your first job as a consultant is not to answer questions but to understand needs."  
+\- Consulting
+
+***
+
+"When someone asks you a question it doesn't imply that you SHOULD know the answer, just that the asker thinks you MIGHT HAVE the answer."  
+\- Questions, say I don't know
+
+***
+
+"Behavior change programs fail when you only give yourself credit when everything goes perfectly."  
+\- Behavior change, failure
+
+***
+
+"Avoid abstractions that are incomprehensible without explanation."  
+\- Abstraction, readability
+
+***
+
+"It is always cheaper in the near term to do nothing."  
+\- Cost, quality, planning
+
+***
+
+"The best carwash in the world won't turn a Chevy into a Cadillac."  
+\- Expectations, limits
+
+***
+
+"We developers live in a cult of writing software that is as good as POSSIBLE, not as good as NECESSARY."  
+\- Quality, value, expectations
+
+***
+
+"Break a technical challenge down far enough and you will find something you can understand, and understand easily.  That's your starting point."  
+\- Challenges
 
 ***
 
