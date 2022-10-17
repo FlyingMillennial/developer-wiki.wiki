@@ -1,18 +1,7 @@
 Having completed a 2 year consulting engagement, what would you do different?
 
-
-
-
-
-\
-
-
-
-Quality
-Quality
-
 - We didn't work on documentation, and I would have done that FIRST upon arriving
-   - There were NO readme.md in any github repo.  No links to products, explanations of the stacks, testing expectations...nothing.
+   - There was NO readme.md in any github repo.  No links to products, explanations of the stacks, testing expectations...nothing.
    - If we had done the research to WRITE that documentation the problems would have become evident more quickly.
 - We didn't have clear visibility into the output of automated regression; we NEED that to have confidence in our changes.
 - If I got HUGE pressure to release something of low quality, I would insist on being moved off after release and not hang around to support something I had little confidence in.
@@ -25,4 +14,5 @@ Things to look out for on the NEXT one:
 - Who are the other tech leads?  What are THEY doing?  Have regular tech leads coffee or something to keep up on things.
 - Process degradation.  You are not the SOLE owner of process.  You can communicate that you expect others to help.
 - Say no if you're busy... to interview duties, extra projects, etc.  Focus on delivery excellence and don't get distracted.
-- Map out the data and systems architecture early on
+- Map out the data and systems architecture early on and put them somewhere accessible.
+- Agree upon a place to document everything and stick to it.
