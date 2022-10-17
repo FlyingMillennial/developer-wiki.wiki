@@ -5,7 +5,7 @@ Modern development teams are asked to do a lot more than they were ten years ago
 - Release management
 - P1 support
 
-...but the modern dev team needs to do all of this.
+...but the modern dev team needs to do all of this themselves so a greater or lesser degree, usually only engaging a specialized team when they get stuck.
 
 When assessing whether a team is actually ready for these responsibilities, we need to look at:
 
