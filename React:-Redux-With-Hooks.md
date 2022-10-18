@@ -5,6 +5,8 @@ It's pretty easy to configure a state implementation that follows the redux patt
 - In App.js, all we have to do is wrap our top-level component in the `ReduxProvider` and now all our nested components have access to our state and our dispatch function.
 - Finally, in some deeply nested component we can access our state and dispatch function.
 
+Code snippets below, working code in [This Repo](https://github.com/FlyingMillennial/use-reducer-test).
+
 ```javascript
 //reducer.js
 export const ACTIONS = {
