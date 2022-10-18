@@ -1,4 +1,4 @@
-It's important to remember that a "Custom Hook" isn't a defined entity, but a design pattern meant to encapsulate various combinations of React hooks for re-use and testability.
+It's important to remember that a "Custom Hook" isn't a defined entity within React (there is no inheritance or extension going on), but a design pattern meant to encapsulate various combinations of React hooks for re-use and testability.
 
 This example fetches some data from an API, pulls out a sub-set of that data, sorts it, and sets up a data/setter tuple to return to whatever component needs this data:
 
