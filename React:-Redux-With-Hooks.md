@@ -2,7 +2,8 @@ It's pretty easy to configure a state implementation that follows the redux patt
 
 - In `reducer.js` we define our actions, our reducer, and our initial state. This is all vanilla JavaScript and can be easily refactored into individual functions for testing and management as we grow.
 - In `ReduxProvider.jsx` we create contexts for both the dispatch function as well as the todos themselves, then use the `useReducer()` hook to instantiate our state object and dispatch function to pass to those providers.  
-- Finally, in App.js, all we have to do is wrap our top-level component in the `ReduxProvider` and now all our nested components have access to our state and our dispatch function.
+- In App.js, all we have to do is wrap our top-level component in the `ReduxProvider` and now all our nested components have access to our state and our dispatch function.
+- Finally, in some deeply nested component we can access our state and dispatch function.
 
 ```javascript
 //reducer.js
@@ -72,4 +73,34 @@ function App() {
 }
 
 export default App;
+```
+```javascript
+//TodoList.jsx
+import React, { useContext } from 'react';
+import { DispatchContext, TodoContext } from "../state/DispatchProvider";
+import { ACTIONS } from "../state/reducer"
+
+const TodoList = () => {
+    const todos = useContext(TodoContext);
+    const dispatch = useContext(DispatchContext);
+
+    const handleClick = (id) => {
+        dispatch({type: ACTIONS.TOGGLE_TODO, payload: id})
+      }
+    
+      const handleDelete = (id) => {
+        dispatch({type: ACTIONS.DELETE_TODO, payload: id})
+      }
+
+    return (
+        <ul>
+            {todos.map((todo) => {
+            return (<li onClick={() => {handleClick(todo.id)}} key={todo.id}>{todo.name} {todo.done ? 'DONE' : 'NOT DONE'} 
+                    <button onClick={() => {handleDelete(todo.id)}}>DELETE</button></li>);
+            })}
+      </ul>
+    );
+};
+
+export default TodoList;
 ```
