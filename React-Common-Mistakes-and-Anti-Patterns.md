@@ -55,6 +55,26 @@ useEffect(() => {
 
 Typically this is combined with the derived state anti-pattern, so a good solution is to try to refactor the derived state into a getter function.
 
-## Referential equality mistakes
+## Re-render mistakes
+
+You need to carefully consider what the effect of a re-render is.  Non-state variables are re-instantiated, functions are re-defined, etc.  This can lead to unexpected behaviors if your mental model isn't accounting for what's actually happening under the hood.
 
 ## Not aborting fetch requests
+
+Fetch requests within `useEffect()` hooks should be aborted with a combination of an `AbortController` and a cleanup callback, avoiding messy issues like debouncing, memory issues, etc:
+
+```javascript
+useEffect(() => {
+   const controller = new AbortController() // This is our tool to abort the request
+   setLoading(true)
+   fetch(url, {signal: controller.signal}) // This settings object with 'signal' ties our controller to our fetch request
+      .then(setData)
+      .catch(setError)
+      .finally(() => setLoading(false))
+
+   // useEffect support a cleanup function that is called when it runs concurrently:
+   return () => {
+      controller.abort() // This reference to the CURRENT context will run the NEXT time useEffect fires
+   }
+}, [url])
+```
