@@ -37,7 +37,23 @@ const adjustStateForSomeReason = () => {
 
 ## State does not update immediately
 
-## Unnecessary useEffect()
+`setState()` is asynchronous!  If you call `setState()` and then immediately try to use the new state, it won't be there yet.  Instead, if you want to react to the change of a state variable you need to use a `useEffect()` hook.
+
+## Setting state in useEffect() when tracking specific state
+
+While not ALWAYS an anti-pattern, it should be avoided.  Why? Because if you're calling `setState()` within a `useEffect()` callback that is fired in response to another state variable changing, the change in the original state variable effectively causes TWO re-render cycles.  
+
+```javascript
+const [firstName, setFirstName] = useState("")
+const [lastName, setLastName] = useState("")
+const [fullName, setFullName] = useState("")
+
+useEffect(() => {
+    setFullName(`${firstName} ${lastName}`)
+}, [firstName, lastName])  // OOPS! This causes TWO rerenders every time first or last name changes!
+```
+
+Typically this is combined with the derived state anti-pattern, so a good solution is to try to refactor the derived state into a getter function.
 
 ## Referential equality mistakes
 
