@@ -61,7 +61,7 @@ You need to carefully consider what the effect of a re-render is.  Non-state var
 
 ## Not aborting fetch requests
 
-Fetch requests within `useEffect()` hooks should be aborted with a combination of an `AbortController` and a cleanup callback, avoiding messy issues like debouncing, memory issues, etc:
+Fetch requests within `useEffect()` hooks should be aborted when another request is generated with a combination of an `AbortController` and a cleanup callback, avoiding messy issues like debouncing, memory issues, etc:
 
 ```javascript
 useEffect(() => {
