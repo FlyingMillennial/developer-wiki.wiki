@@ -18,3 +18,27 @@ const InputComponent = () => {
     );
 };
 ```
+
+## Update with useRef()
+
+There's actually a better way to do this without having to use `useState()`.  In instances where we have a simple controlled input that we want to grab the value off of, we can use the `useRef()` hook to get access to the value of the input, which is more performant since it doesn't engage React's change detection.
+
+```javascript
+import React, { useRef} from 'react';
+
+const InputComponent = () => {
+
+    const inputRef = useRef();
+
+    const doSomethingWithInputValue = () => {
+        const myValue = inputRef.current.value;
+        inputRef.current.value = "";
+    };
+
+    return (
+        <>
+            <input ref={inputRef} type='text'></input>
+        </>
+    );
+};
+```
