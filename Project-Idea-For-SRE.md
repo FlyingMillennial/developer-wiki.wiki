@@ -13,7 +13,9 @@ Pick six Pokemon.  Allows the user to search for and select six Pokemon and save
 ## Stack
 - UI: Create React App / useReducer & useContext for state / AWS S3 for hosting
    - [Deploy Create React App to S3](https://www.youtube.com/watch?v=SHN48wTEQ5I)
+   - To deploy, use `npm run build` in the console, then go to the S3 bucket in AWS and upload all the contents of the /build folder
 - API: Spring Boot / restTemplate for API calls / hibernate for persistence / AWS EC2 for hosting
+   - [Deploy Spring Boot App to Ec2](https://www.youtube.com/watch?v=w7zDItQBo4c)
 - DB: Dynamo DB / AWS
 - Pokemon data source: [okeapi.co/api/v2/pokemon/charmander](https://pokeapi.co/)
 - Monitoring: Dynatrace free version?
