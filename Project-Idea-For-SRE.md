@@ -26,4 +26,4 @@ Pick six Pokemon.  Allows the user to search for and select six Pokemon and save
 - Automated testing: Selenium/Cypress
 
 ## Management
-- PokemonTeamAPI@gmail.com
+- PokemonTeamApp@gmail.com
