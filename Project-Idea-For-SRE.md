@@ -5,6 +5,7 @@ I want to build a project that allows me to demonstrate various practices that l
 - Contextual Logging to Splunk from React and Spring
 - Proactive monitoring
 - Container health checks
+- Working test integration with builds
 
 ## Idea
 Pick six Pokemon.  Allows the user to search for and select six Pokemon and save them as a team.  Allows for searching for teams by name.
