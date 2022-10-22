@@ -22,3 +22,4 @@ Pick six Pokemon.  Allows the user to search for and select six Pokemon and save
   - S3: Manual
   - EC2: TBD
   - Dynamo: AWS UI
+- Automated testing: Selenium/Cypress
