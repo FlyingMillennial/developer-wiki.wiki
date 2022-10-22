@@ -1,0 +1,24 @@
+## Purpose
+I want to build a project that allows me to demonstrate various practices that lead to high reliability, like:
+
+- Exception and error handling in React and Spring
+- Contextual Logging to Splunk from React and Spring
+- Proactive monitoring
+- Container health checks
+
+## Idea
+Pick six Pokemon.  Allows the user to search for and select six Pokemon and save them as a team.  Allows for searching for teams by name.
+
+## Stack
+- UI: Create React App / useReducer & useContext for state / AWS S3 for hosting
+   - [Deploy Create React App to S3](https://www.youtube.com/watch?v=SHN48wTEQ5I)
+- API: Spring Boot / restTemplate for API calls / hibernate for persistence / AWS EC2 for hosting
+- DB: Dynamo DB / AWS
+- Pokemon data source: [okeapi.co/api/v2/pokemon/charmander](https://pokeapi.co/)
+- Monitoring: Dynatrace free version?
+- Logging: Splunk
+- Source control: github
+- Build/Deploy
+  - S3: Manual
+  - EC2: TBD
+  - Dynamo: AWS UI
