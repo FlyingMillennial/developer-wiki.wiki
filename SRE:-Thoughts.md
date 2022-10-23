@@ -27,3 +27,18 @@ A good SRE has direct experience with what can go wrong in a software system, in
 
 - Knowledge of modern architecture, application design and implementation, hardware, CI/CD tools and procedures, testing, logging, monitoring, SDLCs, antipatterns, common issues, solution patterns.
 - Engineering experience; you really need to have built and operated software, ideally as a full stack engineer, to have a full grasp of the issues and the ability to communicate effectively with the teams you support.
+
+## SRE Troubles
+
+Frequently we end up at a place where we've recommended and implemented some SRE patterns and practices, but things still aren't improving.  Why?
+
+- Logging is useless if the solution doesn't handle exceptions granularly
+- Logging is useless if the solution doesn't include necessary context about what was going on when the issue occurred
+- Monitoring is useless if nobody knows it's there
+- Monitoring is useless if nobody knows what to do when the alarms go off
+- Monitoring is useless if nobody has time to react to the alarms or if the go off so much that they're ignored
+- Unit tests are useless if they don't prevent a build from deploying
+- Regression tests are useless if their results never see the light of day
+- Regression tests are useless if automation engineers just rewrite them when they fail without informing the team
+- Repeatable procedures are useless if teams don't have the necessary supervision to maintain their execution
+- Repeatable procedures are useless if teams are too overburdened to carry them out consistently
