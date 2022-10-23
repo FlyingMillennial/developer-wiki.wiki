@@ -1,3 +1,7 @@
+## What is the opportunity for SRE?
+
+Making changes that directly effect the organizations and teams you serve.  If you love hearing "Wow, that really helped!" then SRE is for you.
+
 ## What is the job of an SRE?
 
 To make it easier for DevOps teams to perform the "Ops" part of their job.  This is primarily accomplished through:
