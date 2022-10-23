@@ -16,3 +16,4 @@ Things to look out for on the NEXT one:
 - Say no if you're busy... to interview duties, extra projects, etc.  Focus on delivery excellence and don't get distracted.
 - Map out the data and systems architecture early on and put them somewhere accessible.
 - Agree upon a place to document everything and stick to it.
+- Identify who has the AUTHORITY TO SUPERVISE, and get them to do it.  You can agree to all sorts of delightful process improvements and best practices, but without supervision and accountability it will fall apart over time and under pressure.
