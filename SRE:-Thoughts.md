@@ -6,7 +6,9 @@
 
 ## What is the job of an SRE?
 
-To make it easier for DevOps teams to perform the "Ops" part of their job.  This is primarily accomplished through:
+To make it easier for DevOps teams to perform the "Ops" part of their job.  There's lots of other good side-effects, but bottom line, if you do what's necessary to make software operations EASY for devops teams you will by definition improve a host of other metrics.
+
+This is primarily accomplished through:
 
 - Advising on engineering practices that lead to stability
 - Educating teams on a variety of topics related to software operations
