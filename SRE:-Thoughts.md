@@ -1,6 +1,8 @@
 ## What is the opportunity for SRE?
 
-Making changes that directly effect the organizations and teams you serve.  If you love hearing "Wow, that really helped!" then SRE is for you.
+- Making changes that directly effect the organizations and teams you serve.  If you love hearing "Wow, that really helped!" then SRE is for you.
+- Engaging in activities that require forethought, leadership, depth and breadth of knowledge... but don't take FOREVER to actually bear fruit (see: Solutions Architecture).  If you get bored in less than a year, SRE is for you.
+- Engaging in a wide variety of solutions.  It might be delivering training, hands-on-keyboard engineering, process definition, problem analysis... if you like to do lots of different things, SRE is for you.
 
 ## What is the job of an SRE?
 
