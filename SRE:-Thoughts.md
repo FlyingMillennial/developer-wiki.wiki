@@ -21,6 +21,7 @@ A good SRE has direct experience with what can go wrong in a software system, in
 
 - Communication is king.  You need to be able to clearly describe complex issues, solutions to those issues, and the impact of those solutions on both technology organizations and the wider business.
 - Empathy.  You must be able to put yourself into someone else's shoes.  RARELY are folks behaving maliciously.  USUALLY they're behaving in a way that makes sense when all the factors are taken into account.  YOUR job is to gather information until all the factors are known.
+- Process & Culture expertise. You need to be able to understand an organization's process and culture to actually affect any change.  Just telling people what's wrong isn't enough; you have to tell the write people at the right time in the right way, and then know how to write it down and turn your ideas into work on a backlog that will actually get picked up.
 
 ## What are the hard skills required?
 
