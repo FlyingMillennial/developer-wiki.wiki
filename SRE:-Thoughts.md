@@ -48,5 +48,5 @@ Frequently we end up at a place where we've recommended and implemented some SRE
 - Unit tests are useless if they don't prevent a build from deploying
 - Regression tests are useless if their results never see the light of day
 - Regression tests are useless if automation engineers just rewrite them when they fail without informing the team
-- Repeatable procedures are useless if teams don't have the necessary supervision to maintain their execution
+- Repeatable procedures are useless if teams don't have the necessary supervision and accountability to maintain their execution
 - Repeatable procedures are useless if teams are too overburdened to carry them out consistently
