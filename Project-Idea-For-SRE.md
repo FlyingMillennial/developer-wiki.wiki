@@ -31,3 +31,4 @@ Pick six Pokemon.  Allows the user to search for and select six Pokemon and save
 - PokemonTeamApp@gmail.com
 - [deployed ui](http://pokemon-team-app-ui.s3-website.us-east-2.amazonaws.com/)
 - S3 bucket pokemon-team-app-ui
+- [github repo](https://github.com/FlyingMillennial/pokemon-team)
