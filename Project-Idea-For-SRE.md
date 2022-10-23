@@ -12,8 +12,8 @@ Pick six Pokemon.  Allows the user to search for and select six Pokemon and save
 
 ## Stack
 - UI: Create React App / useReducer & useContext for state / AWS S3 for hosting
-   - [Deploy Create React App to S3](https://www.youtube.com/watch?v=SHN48wTEQ5I)
-   - To deploy, use `npm run build` in the console, then go to the S3 bucket in AWS and upload all the contents of the /build folder
+   - [Deploy Create React App to S3](https://www.youtube.com/watch?v=SHN48wTEQ5I) use this initially
+   - [Deploy react app via AWS codepipeline](https://www.youtube.com/watch?v=zkNdHv1iMgY&t=744s) ...but this is way better.
 - API: Spring Boot / restTemplate for API calls / hibernate for persistence / AWS EC2 for hosting
    - [Deploy Spring Boot App to Ec2](https://www.youtube.com/watch?v=w7zDItQBo4c)
 - DB: Dynamo DB / AWS
@@ -30,5 +30,6 @@ Pick six Pokemon.  Allows the user to search for and select six Pokemon and save
 ## Management
 - PokemonTeamApp@gmail.com
 - [deployed ui](http://pokemon-team-app-ui.s3-website.us-east-2.amazonaws.com/)
-- S3 bucket pokemon-team-app-ui
+- S3 bucket: pokemon-team-app-ui
 - [github repo](https://github.com/FlyingMillennial/pokemon-team)
+- AWS Code Pipeline: pokemon-team-app-ui
