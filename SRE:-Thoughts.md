@@ -38,7 +38,11 @@ A good SRE has direct experience with what can go wrong in a software system, in
 
 ## SRE Troubles
 
-Frequently we end up at a place where we've recommended and implemented some SRE patterns and practices, but things still aren't improving.  SRE has a way of revealing deeper issues at a client; it's hard to improve exception logging when applications swallow all exceptions under a general Exception handler; it's hard to implement processes when nobody is supervising process compliance; it's hard to implement a standardized monitoring solution when many different groups own the technical infrastructure.  More examples:
+Frequently we end up at a place where we've recommended and implemented some SRE patterns and practices, but things still aren't improving.  SRE has a way of revealing deeper issues at a client; it's hard to improve exception logging when applications swallow all exceptions under a general Exception handler; it's hard to implement processes when nobody is supervising process compliance; it's hard to implement a standardized monitoring solution when many different groups own the technical infrastructure.
+
+The inability to **implement** SRE patterns effectively typically indicates underlying **solution quality** issues.
+
+The inability to **execute on the output** of SRE activities typically indicates underlying **process and cultural** issues.
 
 - Logging is useless if the solution doesn't handle exceptions granularly
 - Logging is useless if the solution doesn't include necessary context about what was going on when the issue occurred
