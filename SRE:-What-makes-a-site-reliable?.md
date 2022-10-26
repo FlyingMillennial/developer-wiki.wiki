@@ -40,3 +40,4 @@ There is a hierarchy of factors that leads to site reliability and application s
 - SDLC compliance
 - Team agreements
 - Issue resolution procedures
+- Supervision
