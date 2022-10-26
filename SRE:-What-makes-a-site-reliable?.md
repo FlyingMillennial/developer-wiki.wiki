@@ -37,6 +37,6 @@ There is a hierarchy of factors that leads to site reliability and application s
 ## Organizational Procedures Factors
 - Deployment checklists
 - Measurement and accountability (SLAs/SLOs/SLIs)
-- 
-
-
+- SDLC compliance
+- Team agreements
+- Issue resolution procedures
