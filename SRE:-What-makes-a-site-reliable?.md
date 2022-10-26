@@ -20,6 +20,7 @@ There is a hierarchy of factors that leads to site reliability and application s
 - Scalability
 - Documentation
 - Standardization
+- Regular deployments
 
 ## Application & Platform Observability Factors
 - Real time monitoring
