@@ -20,3 +20,4 @@ const getStateB = () => {
    return stateA + 1; //Now we don't need to worry about keeping anything in sync
 }
 ```
+Take GREAT CARE to plan out the state of your application to avoid derived state.  Spend some time on it and get advice and review from peers.  It's a real skill to ferret out the bare minimum state that your application needs, and one that will massively reduce the complexity of your applications.
