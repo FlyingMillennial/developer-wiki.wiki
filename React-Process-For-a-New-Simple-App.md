@@ -1,5 +1,6 @@
 This is a process for getting started on a new simple React UI.
 
+1. Draw a simple wireframe of your application, noting functionality.
 1. Decide what state you'll need, being careful to consider the derived state anti-pattern.
 1. Start by just putting that state in the app component as use-state; we can refactor more nuanced patterns if we need them later.
 1. Mock any API information you need; right now we're just worried about the components themselves
