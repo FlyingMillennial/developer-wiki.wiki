@@ -1,0 +1,5 @@
+A software engineer in 2022 bears a stronger resemblance to a carpenter than to a scientist.  A carpenter can make a wide variety of useful things with a few tools and a strong knowledge of **repeatable patterns**.  
+
+The carpenter doesn't start from scratch every time they want to join two pieces of wood; they understand what kind of join is best based on the joint's place in the larger piece. They pick from a variety of possible good choices to arrive at one that best meets their needs, but they've practiced each of those techniques by themselves and within other projects.
+
+To become a better software engineer, therefore, instead of pursuing fully functional, completed projects, pursue instead knowledge of a wide variety of repeatable tools and patterns.  Practice them in isolation and within small projects.  Write down the best ones so you can refer back to them later.  Expand your catalogue of idioms and patterns and before long there won't be many problems that you can't solve with a combination of patterns you've seen before. 
