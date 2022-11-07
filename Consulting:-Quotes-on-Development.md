@@ -2,6 +2,11 @@ These are some thoughts I've come up with and written down about software engine
 
 ***
 
+"The only thing a long term goal is good for is helping you determine what to do **right now**."  
+\- goals, objectives
+
+***
+
 "Perfection is the limit of quality as cost approaches infinity."  
 \- Point of diminishing returns, good enough, value
 
