@@ -2,7 +2,7 @@ These are some thoughts I've come up with and written down about software engine
 
 ***
 
-"What can you do **right now** that you will be happy you did an hour from now."  
+"What can you do **right now** that you will be happy you did an hour from now?"  
 \- goals, objectives
 
 ***
