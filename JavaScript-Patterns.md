@@ -34,3 +34,12 @@ const myArrayFunction = (inputArray) => {
      return arrayToDoWorkOn;
 }
 ```
+
+# Fetch
+I always forget that you need to chain two `.then()` statements together when using fetch because the response headers come in before the response body.
+
+```javascript
+fetch(someUrl, someOptions)
+  .then((respose) => response.json()) //THIS then is the promise that resolves with headers; JSON is ANOTHER promise with the body
+  .then((payload) => payload) //THIS is the promise resolving with your data
+```
