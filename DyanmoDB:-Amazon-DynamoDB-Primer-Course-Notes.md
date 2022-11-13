@@ -10,16 +10,16 @@
 
 ### Table records have fields that are identified as:
 - Partition Key: Tells AWS where the data is on a physical storage node; sharding strategy uses this field as its hash input
-- Sort Key / Range Key (optional): Tells AWS how to sort items that use the same attribute as partition key; used to store data close together for better performance
+- Sort Key / Range Key (optional): Tells AWS how to sort items that use the same attribute as partition key; used to store data close together and in sequential order for better performance
 - Primary Key is Either
-   - Partition Key: For tables that have no sort key
+   - Partition Key Only: For tables that have no sort key
    - Composite Key: For tables that DO have a sort key, and the combination of primary key value and sort key value must be unique on the table.
 
 ## Service Technical Overview
 
 ### Secondary Index
-- Local: 5/table, defined when the table is created
-- Global: 20/table, can have partition and sort keys different than the ones defined for the table
+- Local: 5/table, defined when the table is created. Basically just adds additional sort keys.  Can't be added later
+- Global: 20/table, can have partition and sort keys different than the ones defined for the table.  Under the covers this just creates a whole new table that AWS keeps in synch for you.  Every global index, therefore increases cost and introduces the potential for latency.
 
 ### Terms
 - RCU: Read capacity units
