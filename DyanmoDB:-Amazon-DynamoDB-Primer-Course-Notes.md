@@ -1,4 +1,8 @@
 ## Introduction
+
+### Key Concern
+DynamoDB is optimized for KNOWN ACCESS PATTERS.  There is a fair amount of up-front configuration of keys and indexes that is necessary, and that configuration needs to be undertaken with how you want to access the data in mind.
+
 ### Attributes
 - Acid compliance
 - Encryption at rest
