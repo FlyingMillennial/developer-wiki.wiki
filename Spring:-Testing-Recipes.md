@@ -41,3 +41,32 @@ public class SomeControllerTest {
     }
 }
 ```
+
+## Testing Exception Handlers
+
+Basically you just mock the controller or service method to either throw a method directly or call them with data you know will trigger the exception.  Wrap the call in a try/catch/catch, and if the exception that was thrown is caught the test fails as it means YOUR code didn't properly convert the exception.
+
+```java
+    @InjectMocks
+    SomeController someController;
+
+    @Mock
+    SomeService someService;
+
+    @Test
+    public void someControllerShouldCallSomeService() {
+        //Arrange
+        when(someService.someCall()).thenThrow(new Exception());
+
+        //Act / Assert
+        try {
+           someController.someEndpoint();
+        } catch(SomeCustomException e) {
+           System.out.println("customExceptionTest passed")
+        } catch(Exception e) {
+           Assertions.fail("Exception was not converted into SomeCustomException")
+        }
+       
+
+
+```
