@@ -61,6 +61,10 @@
 
 # Service Notes from Class
 
+## CloudFormation
+- A template-driven solution for creating AWS resources
+- Preferred way for defining infrastructure so that it can be recreated if need be
+
 ## IAM
 
 ### Securing you account
