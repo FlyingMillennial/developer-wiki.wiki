@@ -72,6 +72,7 @@
 ### Controlling permissions
 - Policy Documents (JSON): Version, Statement: {Effect, Action, Resource}
   - Effect: What to do (eg Allow)
+    - Explicit DENY will ALWAYS override any allow in other policies
   - Action: What the USER with this policy can do (or not do)
   - Resource: What resource the user can do the action on
 - Policy documents can be assigned to Groups, Users, and Roles
