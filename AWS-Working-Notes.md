@@ -16,6 +16,14 @@
 - Databases: RDS, DynamoDB, Redshift (data warehousing)
 - Networking: VPCs, Direct Connect, Route 53, API Gateway, AWS Global Accelerator
 
+## AWS Well Architected Framework Pillars
+- Operational Excellence
+- Performance Efficiency
+- Security
+- Cost Optimization
+- Reliability
+- Sustainability
+
 ## Solution Architect Associate Exam Guide
 - 100-1000 score, need 720 to pass, 65 questions, 130 minutes
 - Mostly scenario-based questions, some multiple choice (1/4) and (2/5)
