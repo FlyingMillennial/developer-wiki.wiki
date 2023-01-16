@@ -1,7 +1,20 @@
+# AWS course notes
+
 ## AWS Infrastructure
 - Region: Geographic Location containing 2 or more availability zones
 - Availability Zone: Think of it as a data center, but it could be several data center
 - Edge Locations: CDN cache locations (LOTS of them; 215 today)
+
+## Shared Responsibility Model
+- You: Security IN THE CLOUD, Customer Data, Application usage, Configuration, Good architecture
+- Amazon: Security OF THE CLOUD, software, hardware, global infrastructure
+- Shared: Encryption is a shared responsibility
+
+## Key Categories and Services
+- Compute: EC2, Lambda, Elastic Beanstalk
+- Storage: S3, EBS (elastic block store), EFS (elastic files service), FSx, Storage Gateway
+- Databases: RDS, DynamoDB, Redshift (data warehousing)
+- Networking: VPCs, Direct Connect, Route 53, API Gateway, AWS Global Accelerator
 
 ## Solution Architect Associate Exam Guide
 - 100-1000 score, need 720 to pass, 65 questions, 130 minutes
@@ -37,6 +50,9 @@
   - Compute
   - Storage
   - Database
+
+
+# Service Usage Notes
 
 ## EC2
 - When you create a new EC2 instance, the security group needs a custom TCP configuration for the port your spring app runs on.
