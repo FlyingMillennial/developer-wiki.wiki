@@ -84,6 +84,10 @@
 - Group: A group of people like administrators, developers, etc
 - Roles: Internal use within AWS to allow entities to operate
 
+### Notes
+- "Federation" is the fancy term for allowing single-signon via an identity provider within IAM
+- "Permanent" in IAM means that access credentials and permissions require human intervention to update
+
 # Service Usage Tips / How-To
 
 ## EC2
