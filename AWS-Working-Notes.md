@@ -59,8 +59,32 @@
   - Storage
   - Database
 
+# Service Notes from Class
 
-# Service Usage Notes
+## IAM
+
+### Securing you account
+- Root account (email + password) has FULL ADMINISTRATIVE ACCESS.  Should be set up with MFA.
+- Create an admin group for administrators
+- Create user accounts for your administrators
+- Add your users to the admin group
+
+### Controlling permissions
+- Policy Documents (JSON): Version, Statement: {Effect, Action, Resource}
+  - Effect: What to do (eg Allow)
+  - Action: What the USER with this policy can do (or not do)
+  - Resource: What resource the user can do the action on
+- Policy documents can be assigned to Groups, Users, and Roles
+   - Don't add policies to users; add them to groups and add the user to the group
+- IAM Policies are GLOBAL and are not region specific
+- Prefer Amazon managed policies
+
+### Building blocks
+- Users: A person
+- Group: A group of people like administrators, developers, etc
+- Roles: Internal use within AWS to allow entities to operate
+
+# Service Usage Tips / How-To
 
 ## EC2
 - When you create a new EC2 instance, the security group needs a custom TCP configuration for the port your spring app runs on.
