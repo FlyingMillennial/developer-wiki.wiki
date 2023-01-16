@@ -1,3 +1,8 @@
+## AWS Infrastructure
+- Region: Geographic Location containing 2 or more availability zones
+- Availability Zone: Think of it as a data center, but it could be several data center
+- Edge Locations: CDN cache locations (LOTS of them; 215 today)
+
 ## Solution Architect Associate Exam Guide
 - 100-1000 score, need 720 to pass, 65 questions, 130 minutes
 - Mostly scenario-based questions, some multiple choice (1/4) and (2/5)
@@ -20,6 +25,18 @@
       - Storage solutions
       - compute and database services
       - network architectures
+- Service CATEGORIES on the exam
+  - Containers
+  - Application integration
+  - AWS cost management
+  - Analytics
+  - Security Identity and Compliance
+  - Management and Governance
+  - Migration and transfer
+  - Network and Content Delivery
+  - Compute
+  - Storage
+  - Database
 
 ## EC2
 - When you create a new EC2 instance, the security group needs a custom TCP configuration for the port your spring app runs on.
