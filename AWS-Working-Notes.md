@@ -88,6 +88,9 @@
 - "Federation" is the fancy term for allowing single-signon via an identity provider within IAM
 - "Permanent" in IAM means that access credentials and permissions require human intervention to update
 
+## STS - Security Token Service
+- Allows users to assume roles in AWS
+
 # Service Usage Tips / How-To
 
 ## EC2
