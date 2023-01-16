@@ -1,3 +1,26 @@
+## Solution Architect Associate Exam Guide
+- 100-1000 score, need 720 to pass, 65 questions, 130 minutes
+- Mostly scenario-based questions, some multiple choice (1/4) and (2/5)
+- Domains
+  - Design resilient architecture
+     - Multi-tier architecture
+     - Highly available/fault tolerant
+     - Decoupling mechanisms
+     - Choose appropriate resilient storage
+  - Design high-performing architectures
+     - Identify elastic and scalable solutions for workload
+     - high performing and scalable storage
+     - Networking solutions
+     - Database solutions
+  - Design secure architectures
+     - Secure access (IAM, SSO, etc)
+     - Secure application tiers
+     - Selecting appropriate data security options
+  - Design cost-optimized architectures
+      - Storage solutions
+      - compute and database services
+      - network architectures
+
 ## EC2
 - When you create a new EC2 instance, the security group needs a custom TCP configuration for the port your spring app runs on.
 
