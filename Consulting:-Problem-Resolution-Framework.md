@@ -14,7 +14,7 @@ This is where you'll start having "Aha!" moments.  Remember:
 ## 4. Identify the individuals in those roles who are accountable for solving the problem
 - Do the leaders identified have the AUTHORITY to direct the work necessary to resolve this problem?
   
-  If they don't have the authority to direct the work, or if their authority regularly trumped by others, the problem won't get fixed.
+  If they don't have the authority to direct the work, or if their authority regularly trumped by others, the problem won't get fixed.  Remember, authority isn't just about org charts; it's also about process. Make sure that the leader has a seat at the table when prioritizing a team's work.
 
 - Do the leaders identified have the TIME TO SUPERVISE the resolution of this problem?
 
