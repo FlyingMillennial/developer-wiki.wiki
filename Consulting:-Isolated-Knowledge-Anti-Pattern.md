@@ -15,7 +15,7 @@ The Isolated Knowledge anti-pattern occurs when top technical talent creates a s
 
 10% of your staff are slackers who interview well.  They made it through the filter and aren't doing much, if anything.
 
-The remaining 80% are reasonably good at their jobs, bring 70-80% effort consistently, and take the path of least resistance.  They do what they're told, to the standard they're held to, and not much more.  These folks aren't BAD employees, but they do [require supervision](https://github.com/FlyingMillennial/developer-wiki/wiki/Consulting:-Development-Teams----Some-Supervision-Required).
+The remaining 80% are reasonably good at their jobs, bring 70-80% effort consistently, and take the path of least resistance.  They do what they're told, to the standard they're held to, and not much more.  These folks aren't BAD employees, but they do [require supervision](https://github.com/FlyingMillennial/developer-wiki/wiki/Consulting:-Development-Teams----Some-Supervision-Required), which isn't happening because of...
 
 ### Lack of role clarity or lack of supervisor time and attention
 Product Delivery Managers, Product Owners and Architects have distinct roles.  The product owner decides **WHAT** the team should be doing, the architect advises on **how** that ought to be done within the organization, and the PDM supervises that the team is **FOLLOWING STANDARDS AND PROCEDURES**.
