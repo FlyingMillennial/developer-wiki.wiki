@@ -22,4 +22,4 @@ This is where you'll start having "Aha!" moments.  Remember:
 
 - Does the resolution of this problem align with the goals of the organization these leaders operate in?
 
-  If solving the problem doesn't align with the wider goals of the organization then other priorities will take precedence
+  If solving the problem doesn't align with the wider goals of the organization then other priorities will take precedence.
