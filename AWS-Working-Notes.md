@@ -110,3 +110,4 @@
 - `nohup {someCommand} &`: runs the specified command in the background so it keeps going when you close your ssh connection
 - `ps -A`: returns a list of currently running processes
 - `kill {processID}` kills a currently running process
+- `chmod +x {some-sh-script}` allows for running a shell script
