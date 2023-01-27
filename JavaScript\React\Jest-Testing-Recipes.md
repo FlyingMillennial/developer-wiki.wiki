@@ -28,3 +28,18 @@ const someArguments = (setQueryParam as jest.Mock).mock.calls[0]
 // Regularly instantiated jest.fn()
 const someOtherArguments = mockedFunction.mock.calls[0]
 ```
+
+## Awaiting an asynchronous callback within an a component
+If you've written a component that contains a callback that fires on a user action (`click`, etc), and that callback executes some async code, you need to handle that in a specific way when writing tests.  Without some extra setup, your assertions will run prior to your event callback completing.  You need to mark the callback passed to `it()` as async, as well as using an `await act()` function, likewise marking the callback as async:
+
+```typescript
+it('should test some async code', async () => {
+   //...setting up the test
+
+   await act( async() => {
+      //...do some aynchronous stuff, which will run to completion prior to exiting this block
+   });
+
+   //...performing some assertions
+});
+```
