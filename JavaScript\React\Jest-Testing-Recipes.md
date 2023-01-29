@@ -19,6 +19,13 @@ jest.mock('../../utils/urlUtils', () => {
 });
 ```
 
+...further, if you the import you want to mock returns a promise, you can use `jest.fn()` along with a callback that returns `Promise.resolve(myThing)` like so:
+
+```javascript
+// Call mock() with jest.fn() with an anonymous arrow function that returns a resolved promise with our data
+jest.mock('../../api/searchResultsClient', () => jest.fn(() => Promise.resolve(mockData)));
+```
+
 ## Access the parameters a mocked function was called with
 If you want to write assertions about the values a mocked function was called with, you can do that on both directly instantiated `jest.fn()` mocks as well as on imported mocks.  This example is in typescript as there is some special casting required:
 
