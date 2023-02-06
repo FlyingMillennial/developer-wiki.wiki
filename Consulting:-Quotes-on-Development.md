@@ -2,6 +2,11 @@ These are some thoughts I've come up with and written down about software engine
 
 ***
 
+"You cannot apply all of the axioms of scrum to a situation where the solution is determined ahead of time."
+\- Scrum, Agile
+
+***
+
 "What can you do **right now** that you will be happy you did an hour from now?"  
 \- goals, objectives
 
