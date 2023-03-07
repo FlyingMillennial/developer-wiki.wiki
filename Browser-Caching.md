@@ -16,3 +16,6 @@ When the content of an asset changes, the name/path combination to that asset ch
 
 ### Why not cache-bust and use headers to cache forever?
 Sometimes you might want to modify an asset's response headers without actually changing the asset.  If for whatever reason you wanted to change a caching policy without modifying the actual resource, you'd want to be able to do that, if not immediately, at least on some known time scale.
+
+### ETag
+The entity tag (ETag) header further reduces the instance of issue #1 when cache-busting and using medium-term explicit cache headers.  When a resource is requested from a server, the ETag is provided in a `if-none-match` header.  If the server's ETag and the browser's ETag match, the server returns a 304 telling the browser to keep the version it has.
