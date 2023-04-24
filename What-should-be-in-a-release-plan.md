@@ -12,7 +12,7 @@ What specifically is changing and why?
 What are the steps to release this feature?
 
 ### Observability
-How are you going to know that everything is working properly (or not)?
+How are you going to know that everything is working properly (or not) once your deployment is complete?
 
 ### Failure Plan
 - How are you going to quickly revert to the previous state if an issue is discovered?
