@@ -1,4 +1,4 @@
-There are a million tools to document all this, but the following are the critical pieces of releasing with confidence:
+There are a million tools to document and accomplish all this, but the following are the critical pieces of releasing with confidence:
 
 ### Changes
 What specifically is changing and why?
