@@ -1,0 +1,19 @@
+There are a million tools to document all this, but the following are the critical pieces of releasing with confidence:
+
+### Changes
+What specifically is changing and why?
+
+### Confidence
+- Why are you confident that the changes you were asked for are the changes that you implemented?
+- Why are you confident that you didn't make any unintended changes?
+- Why are you confident that future changes won't accidentally and unknowingly change the functionality you are implementing?
+
+### Procedures
+What are the steps to release this feature?
+
+### Observability
+How are you going to know that everything is working properly (or not)?
+
+### Failure Plan
+- How are you going to quickly revert to the previous state if an issue is discovered?
+- How are you going to inform the right people that an issue has occurred and that you're implementing a failure plan?
