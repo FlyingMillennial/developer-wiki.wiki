@@ -13,7 +13,8 @@ What specifically is changing and why?
 - What is your plan if those conditions aren't met?
 
 ### Procedures
-What are the steps to release this feature?
+- What are the steps to deploy this feature?
+- What are the steps to validate that the deployment was successful?
 
 ### Observability
 How are you going to know that everything is working properly (or not) once your deployment is complete?
