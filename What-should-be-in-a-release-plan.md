@@ -8,7 +8,7 @@ What specifically is changing and why?
 - Why are you confident that you didn't make any unintended changes?
 - Why are you confident that future changes won't accidentally and unknowingly change the functionality you are implementing?
 
-## Dependencies
+### Dependencies
 - Are there any other releases or conditions that need to be successful for your release to be successful?
 - What is your plan if those conditions aren't met?
 
