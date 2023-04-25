@@ -12,11 +12,11 @@ What specifically is changing and why?
 - Are there any other releases or conditions that need to be successful for your release to be successful?
 - What is your plan if those conditions aren't met?
 
-### Procedures
+### Deployment Procedures
 - What are the steps to deploy this feature?
 - What are the steps to validate that the deployment was successful?
 
-### Observability
+### Production Observability
 How are you going to know that everything is working properly (or not) once your deployment is complete?
 
 ### Failure Plan
