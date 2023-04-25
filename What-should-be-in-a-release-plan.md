@@ -1,6 +1,6 @@
 "You cannot accomplish release excellence without also accomplishing development excellence."
 
-There are a million tools to document and accomplish all this, but the following are the critical pieces of releasing with confidence.  Setting these expectations for a delivery team will allow that team to create the appropriate procedures for developing features in a manner that meets the expectations without being too prescriptive on HOW they do their work.
+There are a million tools to document and accomplish all this, but the following are the critical pieces of releasing with confidence.  Setting these expectations for a delivery team will allow that team to create the appropriate procedures for developing features in a robust manner without being too prescriptive on HOW they do their work.
 
 ### Changes
 What specifically is changing and why?
