@@ -1,4 +1,4 @@
-"You cannot accomplish release excellence without also accomplishing development excellence. Holding yourself accountable for the former will invariably result in the latter."
+"You cannot accomplish release excellence without also accomplishing development excellence. Holding yourself (our your teams) accountable for the former will invariably result in the latter."
 
 There are a million tools to document and accomplish all this, but the following are the critical pieces of releasing with confidence.  Setting these expectations for a delivery team will allow that team to create the appropriate procedures for developing features in a robust manner without being too prescriptive on HOW they do their work.
 
