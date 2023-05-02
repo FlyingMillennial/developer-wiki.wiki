@@ -2,6 +2,11 @@ These are some thoughts I've come up with and written down about software engine
 
 ***
 
+"A coder writes code.  A software engineer creates, deploys, manages, and supports software so that it can effectively meet the needs of its users."  
+\- Software, career
+
+***
+
 "You cannot apply all of the axioms of scrum to a situation where the solution is determined ahead of time."  
 \- Scrum, Agile
 
