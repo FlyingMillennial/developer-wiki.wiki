@@ -28,7 +28,7 @@ The tools get all the attention, but often implementation issues and inconsisten
 - Overly aggressive data obfuscation
 
 ### Organizational issues
-Organization issues typically hamper the "figure it out" phase of addressing production problems.  The tools don't matter if we can't get the attention of right teams, and that looks like:
+Organizational issues typically hamper the "figure it out" phase of addressing production problems.  The tools don't matter if we can't get the attention of right teams, and that looks like:
 
 - Not in my backyard anti-pattern - nobody really looks at the issue, just whether it's "theirs"
 - Game of telephone anti-pattern - an actor in a distributed transaction just passes the issue to the next actor in the chain
