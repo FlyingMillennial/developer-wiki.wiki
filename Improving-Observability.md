@@ -42,7 +42,7 @@ Just having the right tools doesn't matter much if teams don't know how to use t
 - Using the wrong tool for the job; "What happened with this specific transaction?" and "Is everything okay right now?" are very different questions that require different tool sets.
 - Not understanding the architecture; the best observability tools are useless if you don't have some knowledge of the infrastructure.
 - Not knowing when to bring in more resources; who else in the organization can I reach out to for help?
-- Lack of network and lower-level VM knowledge; modern DevOps teams have shouldered network and sys-admin responsibilities that they're often not ready for.
+- Lack of network, deployment, and lower-level VM knowledge; modern DevOps teams have shouldered network and sys-admin responsibilities that they're often not ready for.
 
 ### Team access issues
 Often teams with adequate skills, tools, and processes are locked out of the systems and conversations they need to do their jobs.
