@@ -34,6 +34,7 @@ Organizational issues typically hamper the "figure it out" phase of addressing p
 - Game of telephone anti-pattern - an actor in a distributed transaction just passes the issue to the next actor in the chain
 - Inconsistent processes for raising issues with teams
 - Opaque organizational structure ("I know what's wrong, but who do I contact?")
+- Accountability without authority; the teams responsible for fixing the issues aren't empowered prioritize and address root causes.
 
 ### Team skill issues
 Just having the right tools doesn't matter much if teams don't know how to use them properly.
