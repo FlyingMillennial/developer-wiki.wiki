@@ -8,7 +8,7 @@ A typical goal of organizations pursuing operational maturity is to be able to:
 The first two items in that list are frequently lumped into the category of "observability".  Teams struggle to set up monitoring and alerting systems to know when something is going off the rails, and they struggle even more when trying to figure out exactly what's going wrong.  While it's tempting to just implement as many monitoring tools and dashboards as possible in the hope that things get better, understanding the root causes of difficulties in these areas and addressing them directly will produce more effective results.
 
 ### Application issues
-The biggest fallacy out there is "we have high quality applications, we just have observability issues."  This typically isn't the case, and there are specific improvements to the apps themselves that will pave the way for improved observabiliyt.  For observability tooling to function properly, applications need to tell the outside world when something is going wrong and clearly articulate what the issue is.  Common problems include:
+The biggest fallacy out there is "we have high quality applications, we just have observability issues."  This typically isn't the case, and there are specific improvements to the apps themselves that will pave the way for improved observability.  For observability tooling to function properly, applications need to tell the outside world when something is going wrong and clearly articulate what the issue is.  Common problems include:
 
 - Inadequate logging
 - Exceptions swallowed or obfuscated by overly general `catch` logic
