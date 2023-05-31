@@ -2,7 +2,7 @@ These are some thoughts I've come up with and written down about software engine
 
 ***
 
-"The job of a product delivery manager is to use influence and authority to supervise the processes that bring a team's capabilities to bear on its responsibilities."  
+"The job of a product delivery manager is to use influence and authority to operationalize processes that bring a team's capabilities to bear on its responsibilities."  
 \- Management
 
 ***
