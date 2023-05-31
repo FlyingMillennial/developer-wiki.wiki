@@ -2,6 +2,11 @@ These are some thoughts I've come up with and written down about software engine
 
 ***
 
+"The job of a product delivery manager is to use influence and authority to supervise the processes that bring a team's capabilities to bear on its responsibilities."  
+\- Management
+
+***
+
 "A coder writes code.  A software engineer creates, deploys, manages, and supports software so that it can effectively meet the needs of its users."  
 \- Software, career
 
