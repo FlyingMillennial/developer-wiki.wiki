@@ -22,6 +22,16 @@ The best way to develop this expertise is to read and ask questions.  Write down
 ### Technical Implementation Fluency
 How do things work HERE?  What are the quirks of this organization's technology?  What works well?  What works poorly?  Are there systems that only a few people understand?  
 
-General technical expertise is great.  Knowing languages, frameworks, patterns, and architectural styles is valuable and a pre-requisite for most technology careers.  But if you want to be more than a nameless skill set at your organization, you need to be able to navigate  
+General technical expertise is great.  Knowing languages, frameworks, patterns, and architectural styles is valuable and a pre-requisite for most technology careers.  But if you want to be more than a nameless skill set at your organization, you need to be able to navigate the actual infrastructure they have in place.  At a minimum, you need to develop the breadth to understand the job each piece of the architecture accomplishes.
+
+Reading documentation, digging into source code, using visibility tools like Dynatrace, and chatting with folks who have been with the organization a long time are all great ways to develop this fluency.
 
 ### Organizational Structure
+Now that you know WHAT the organization does and HOW it does it, you need to know WHO the actors are.  Who's responsible for what?  How do teams fall together within the organization?  What are the goals of those larger teams?  What are the motivations of the leaders of those teams?
+
+Knowing what to do and how to do it is useless if you can't rally the resources necessary to do the work.  It's not always intuitive, especially in big organizations, who can help accomplish a certain task.  It can take weeks to track down the right resource, and even longer to figure out how to actually enlist their aid.  
+
+You're never going to know everything, but if you know who to ask you're going to be a valuable partner and a go-to resource for your peers and partners.  You can develop this knowledge by reviewing org charts, making sure you understand what teams people are on, and paying attention to communications about goals and organizational changes.
+
+### The bottom line
+Just being a great engineer won't always get you noticed, and getting noticed gets you to the next level.  Take the time to develop expertise in the areas mentioned above and be vocal about what you know once you get there.  You'll be someone's right-hand in no time.
