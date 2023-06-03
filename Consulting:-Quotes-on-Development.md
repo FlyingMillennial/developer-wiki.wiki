@@ -2,6 +2,11 @@ These are some thoughts I've come up with and written down about software engine
 
 ***
 
+"You cannot accomplish release excellence without also accomplishing development excellence. Holding yourself (our your teams) accountable for the former will invariably result in the latter."  
+\- Release, confidence, quality
+
+***
+
 "The job of a product delivery manager is to use influence and authority to operationalize processes that bring a team's capabilities to bear on its responsibilities."  
 \- Management
 
