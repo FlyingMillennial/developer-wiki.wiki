@@ -1,3 +1,32 @@
+## Basic React Component Test
+
+It's important to use the `act()` function for rendering and to clean up after each test to avoid confusing behavior, but all in all, pretty basic:
+
+```javascript
+import React from "react";
+import { render, unmountComponentAtNode } from "react-dom";
+import { act } from "react-dom/test-utils";
+
+let container = null;
+beforeEach(() => {
+  container = document.createElement("div");
+  document.body.appendChild(container);
+});
+
+afterEach(() => {
+  // cleanup on exiting
+  unmountComponentAtNode(container);
+  container.remove();
+  container = null;
+});
+
+it("", () => {
+  act(() => {
+    render(<MyAwesomeComponent />, container);
+  });
+});
+```
+
 ## Mocking an imported item
 You have to override the import's value using `jest.mock()` in the outermost scope of the test or in a `beforeAll()` block:
 
