@@ -24,6 +24,7 @@ it("", () => {
   act(() => {
     render(<MyAwesomeComponent />, container);
   });
+  expect(1+1).toEqual(2);
 });
 ```
 
