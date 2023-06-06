@@ -14,7 +14,6 @@ beforeEach(() => {
 });
 
 afterEach(() => {
-  // cleanup on exiting
   unmountComponentAtNode(container);
   container.remove();
   container = null;
