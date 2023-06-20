@@ -4,6 +4,7 @@ Often applications that are "bad" or "a mess" do a poor job of handling error sc
 
 
 ### Procedure
+Naming a thing demystifies that thing.  Uncertainty about application issues can be dramatically reduced by naming and logging the existing error flow prior to addressing the issues themselves.
 
 1. Understand and uniquely identify your error scenarios with names
 1. Establish constants to identify those scenarios within the application and create robust comments on the nature of those scenarios
