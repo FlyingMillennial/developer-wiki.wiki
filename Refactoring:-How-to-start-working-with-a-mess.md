@@ -19,3 +19,4 @@ This approach has a number of benefits that can be gained with minimal risk of r
 - Developers get experience with the build and deploy processes
 - Provides a baseline for current error counts to compare with ongoing updates
 - Establishes a repeatable pattern for handling and logging errors
+- Backlog of tech debt and refactoring almost populates itself
