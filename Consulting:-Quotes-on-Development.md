@@ -2,7 +2,12 @@ These are some thoughts I've come up with and written down about software engine
 
 ***
 
-"You cannot accomplish release excellence without also accomplishing development excellence. Holding yourself (our your teams) accountable for the former will invariably result in the latter."  
+"Often technology organizations will try to 'optimize' something that actually needs to be FIXED.  You can't optimize something that's broken; you have to fix it first.  Put another way, you have to get it TRUED up before you can get it TUNED up."  
+\- Optimization, quality
+
+***
+
+"You cannot accomplish release excellence without also accomplishing development excellence. Holding yourself (or your teams) accountable for the former will invariably result in the latter."  
 \- Release, confidence, quality
 
 ***
