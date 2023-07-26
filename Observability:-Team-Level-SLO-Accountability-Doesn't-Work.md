@@ -35,7 +35,7 @@ At this point, the SLOs STILL aren't providing much value, and a ton of chores h
 Instead of **team** accountability for SLOs, there needs to be **organizational** accountability and the authority to boot.  Organizational authority and coordination, often accomplished by an SRE team reporting to a senior leader, provides:
 
 - A consistent way to handle prioritization of issues when they arise
-- Top-level view of all SLOs and their status, leading to more clearly understood risk
+- A top-level view of all SLOs and their status, leading to more clearly understood risk
 - A way for teams to avoid being accountable for problems they can't fix
 - A way to avoid alert fatigue in a standardized manner
 
