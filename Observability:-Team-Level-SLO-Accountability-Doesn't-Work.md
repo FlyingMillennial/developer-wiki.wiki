@@ -39,4 +39,4 @@ Instead of **team** accountability for SLOs, there needs to be **organizational*
 - A way for teams to avoid being accountable for problems they can't fix
 - A way to avoid alert fatigue in a standardized manner
 
-The root cause of MOST issues in development organizations is accountability without authority.  Team level accountability for SLOs doesn't work if the team lacks the authority to prioritize resolution of violations.  Moving the accountability UP is the best way to resolve the issue.
+The root cause of MOST issues in development organizations is accountability without authority.  Team level accountability for SLOs doesn't work if the team lacks the authority to prioritize resolution of violations.  Moving the accountability UP is the best way to effectively understand and prioritize SLO resolution work against all the other priorities of the organization.
