@@ -1,5 +1,8 @@
-Running through: https://www.w3schools.com/python/default.asp
-Current progress: Variables
+**Running through:**
+https://www.w3schools.com/python/default.asp
+
+**Current progress:**
+Variables
 
 ### Errors
 - IndentationError
