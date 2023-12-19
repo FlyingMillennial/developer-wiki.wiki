@@ -1,8 +1,8 @@
 **Running through:**
 https://www.w3schools.com/python/default.asp
 
-**Current progress:**
-Variables
+**Next module:**
+Python Strings
 
 ### Errors
 - IndentationError
