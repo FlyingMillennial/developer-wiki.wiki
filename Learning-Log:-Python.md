@@ -20,3 +20,8 @@ Python Strings
 - In Python blocks are denoted with indentation, not curly braces.
 - Semicolons aren't necessary to end statements
 - snake_case is preferred to camelCase
+
+### JS vs Python Similarities
+- Both interpreted languages
+- Both loosely typed
+- Both support first-class and higher-order functions
