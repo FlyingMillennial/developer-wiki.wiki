@@ -2,7 +2,7 @@
 https://www.w3schools.com/python/default.asp
 
 **Next module:**
-Python Strings
+Python Booleans
 
 ### Errors
 - IndentationError
