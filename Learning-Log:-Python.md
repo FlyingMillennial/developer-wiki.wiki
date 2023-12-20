@@ -22,6 +22,7 @@ Python Booleans
 - Semicolons aren't necessary to end statements
 - snake_case is preferred to camelCase
 - `True` and `False` Boolean literals are capitalized in python
+- Use the `not` keyword instead of `!` for Boolean inversion
 
 ### JS vs Python Similarities
 - Both interpreted languages
