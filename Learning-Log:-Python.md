@@ -20,6 +20,7 @@ Python Strings
 - In Python blocks are denoted with indentation, not curly braces.
 - Semicolons aren't necessary to end statements
 - snake_case is preferred to camelCase
+- `True` and `False` Boolean literals are capitalized in python
 
 ### JS vs Python Similarities
 - Both interpreted languages
