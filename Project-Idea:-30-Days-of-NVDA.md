@@ -13,3 +13,6 @@ Spend 30 minutes a day for 30 days reading the news with NVDA.
   - No screen
 
 Record this using a camera on me in the corner, with the primary view being the screen, and the audio from NVDA clearly captured.  Post the videos on YouTube in a playlist.
+
+## Resources
+- [NVDA Getting Started](https://www.youtube.com/watch?v=-L00rrNNaGs)
