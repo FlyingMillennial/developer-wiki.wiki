@@ -15,9 +15,17 @@ Spend 30 minutes a day for 30 days reading the news with NVDA.
 Record this using a camera on me in the corner, with the primary view being the screen, and the audio from NVDA clearly captured.  Post the videos on YouTube in a playlist.
 
 ## Resources
-- [NVDA Getting Started](https://www.youtube.com/watch?v=-L00rrNNaGs)
+- [NVDA Getting Started](https://www.youtube.com/watch?v=h09RaEsRn6Q)
 
-## Notes
+## Shortcuts
 - Start NVDA: CTRL + ALT + N
 - Stop Reading: CTRL
 - Shift + TAB takes us backward... which is useful when you want to get to the end off a dialog
+- H / Shift + H navigates heading
+- Up / Down navigate line to line
+- NVDA + F7 opens up the elements list
+- NVDA + Down: Start reading
+
+## Modes
+- Browse: used for reading the page
+- Focus: used for filling out forms
