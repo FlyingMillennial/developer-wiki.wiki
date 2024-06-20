@@ -16,3 +16,8 @@ Record this using a camera on me in the corner, with the primary view being the 
 
 ## Resources
 - [NVDA Getting Started](https://www.youtube.com/watch?v=-L00rrNNaGs)
+
+## Notes
+- Start NVDA: CTRL + ALT + N
+- Stop Reading: CTRL
+- Shift + TAB takes us backward... which is useful when you want to get to the end off a dialog
